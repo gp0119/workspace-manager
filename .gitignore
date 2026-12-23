@@ -1,2 +1,9 @@
 prefs.plist
 .DS_Store
+.idea
+.vscode
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.alfredworkflow

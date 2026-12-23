@@ -18,16 +18,6 @@
 				<key>vitoclose</key>
 				<false/>
 			</dict>
-			<dict>
-				<key>destinationuid</key>
-				<string>663A8F71-BD10-4E58-AF25-F61E411D5C9C</string>
-				<key>modifiers</key>
-				<integer>1048576</integer>
-				<key>modifiersubtext</key>
-				<string>copy to clioboard</string>
-				<key>vitoclose</key>
-				<false/>
-			</dict>
 		</array>
 		<key>4D0F98B5-A770-4655-B924-AFA64125CBB4</key>
 		<array>
@@ -46,25 +36,37 @@
 		<array>
 			<dict>
 				<key>destinationuid</key>
-				<string>0FDFEC86-243D-4A13-BEF3-A1A8AA5A584C</string>
+				<string>A1B2C3D4-1111-4000-8000-000000000003</string>
 				<key>modifiers</key>
 				<integer>0</integer>
 				<key>modifiersubtext</key>
 				<string></string>
 				<key>sourceoutputuid</key>
-				<string>F87E5E13-7AC1-47F1-B75D-0E344EAF0111</string>
+				<string>A1B2C3D4-2222-4000-8000-000000000001</string>
 				<key>vitoclose</key>
 				<false/>
 			</dict>
 			<dict>
 				<key>destinationuid</key>
-				<string>0FDFEC86-243D-4A13-BEF3-A1A8AA5A584C</string>
+				<string>40FEE1DE-4913-41C5-B8BC-FCBBF58C0DEC</string>
 				<key>modifiers</key>
 				<integer>0</integer>
 				<key>modifiersubtext</key>
 				<string></string>
 				<key>sourceoutputuid</key>
-				<string>49C09086-DA69-45AB-8C62-B90E1A7E9DD4</string>
+				<string>A1B2C3D4-2222-4000-8000-000000000002</string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+			<dict>
+				<key>destinationuid</key>
+				<string>663A8F71-BD10-4E58-AF25-F61E411D5C9C</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>sourceoutputuid</key>
+				<string>A1B2C3D4-2222-4000-8000-000000000003</string>
 				<key>vitoclose</key>
 				<false/>
 			</dict>
@@ -91,19 +93,97 @@
 				<key>vitoclose</key>
 				<false/>
 			</dict>
+		</array>
+		<key>A1B2C3D4-1111-4000-8000-000000000001</key>
+		<array>
 			<dict>
 				<key>destinationuid</key>
-				<string>663A8F71-BD10-4E58-AF25-F61E411D5C9C</string>
+				<string>69C725F5-2A74-4863-965D-0B8BAD0095F6</string>
 				<key>modifiers</key>
-				<integer>1048576</integer>
+				<integer>0</integer>
 				<key>modifiersubtext</key>
-				<string>copy to clioboard</string>
+				<string></string>
 				<key>vitoclose</key>
 				<false/>
 			</dict>
 		</array>
+		<key>A1B2C3D4-1111-4000-8000-000000000002</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>A1B2C3D4-1111-4000-8000-000000000003</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+		<key>A1B2C3D4-1111-4000-8000-000000000003</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>A1B2C3D4-1111-4000-8000-000000000004</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+		<key>A1B2C3D4-1111-4000-8000-000000000004</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>69C725F5-2A74-4863-965D-0B8BAD0095F6</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+		<key>A8C4ABAA-B471-4121-8BC1-C6625AD40D94</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>A1B2C3D4-1111-4000-8000-000000000005</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+		<key>C1B2C3D4-1111-4000-8000-000000000001</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>C1B2C3D4-1111-4000-8000-000000000002</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<true/>
+			</dict>
+		</array>
 		<key>C8F71183-39A6-4E9A-B220-5B527E7F2D48</key>
 		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>A1B2C3D4-1111-4000-8000-000000000001</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
 			<dict>
 				<key>destinationuid</key>
 				<string>CBD343D1-1736-4418-B8D9-80A60D4E10DE</string>
@@ -139,16 +219,6 @@
 		<array>
 			<dict>
 				<key>destinationuid</key>
-				<string>40FEE1DE-4913-41C5-B8BC-FCBBF58C0DEC</string>
-				<key>modifiers</key>
-				<integer>1048576</integer>
-				<key>modifiersubtext</key>
-				<string>Reveal File in Finder</string>
-				<key>vitoclose</key>
-				<false/>
-			</dict>
-			<dict>
-				<key>destinationuid</key>
 				<string>69C725F5-2A74-4863-965D-0B8BAD0095F6</string>
 				<key>modifiers</key>
 				<integer>0</integer>
@@ -162,13 +232,107 @@
 	<key>createdby</key>
 	<string>gp</string>
 	<key>description</key>
-	<string>open projects by alfred</string>
+	<string>使用任意 IDE、Git 客户端、终端或多工具组合快速打开工作区项目与访达目录</string>
 	<key>disabled</key>
 	<false/>
 	<key>name</key>
 	<string>workspace-manager</string>
 	<key>objects</key>
 	<array>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>alfredfiltersresults</key>
+				<false/>
+				<key>argumenttreatemptyqueryasnil</key>
+				<true/>
+				<key>argumenttrimmode</key>
+				<integer>0</integer>
+				<key>argumenttype</key>
+				<integer>1</integer>
+				<key>escaping</key>
+				<integer>102</integer>
+				<key>keyword</key>
+				<string>{var:project_keyword}</string>
+				<key>queuedelaycustom</key>
+				<integer>3</integer>
+				<key>queuedelayimmediatelyinitially</key>
+				<true/>
+				<key>queuedelaymode</key>
+				<integer>0</integer>
+				<key>queuemode</key>
+				<integer>1</integer>
+				<key>runningsubtext</key>
+				<string>正在加载项目列表...</string>
+				<key>script</key>
+				<string>./run.sh projects -- "$1"</string>
+				<key>scriptargtype</key>
+				<integer>1</integer>
+				<key>scriptfile</key>
+				<string></string>
+				<key>subtext</key>
+				<string>回车：上次使用的应用 · ⌘：选择应用/组合 · ⌥：终端 · ⌃：访达 · ⇧：复制路径</string>
+				<key>title</key>
+				<string>搜索工作区项目</string>
+				<key>type</key>
+				<integer>11</integer>
+				<key>withspace</key>
+				<true/>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.input.scriptfilter</string>
+			<key>uid</key>
+			<string>A1B2C3D4-1111-4000-8000-000000000001</string>
+			<key>version</key>
+			<integer>3</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>alfredfiltersresults</key>
+				<false/>
+				<key>argumenttreatemptyqueryasnil</key>
+				<true/>
+				<key>argumenttrimmode</key>
+				<integer>0</integer>
+				<key>argumenttype</key>
+				<integer>1</integer>
+				<key>escaping</key>
+				<integer>102</integer>
+				<key>keyword</key>
+				<string>{var:key1}||{var:dynamic_keywords}</string>
+				<key>queuedelaycustom</key>
+				<integer>3</integer>
+				<key>queuedelayimmediatelyinitially</key>
+				<true/>
+				<key>queuedelaymode</key>
+				<integer>0</integer>
+				<key>queuemode</key>
+				<integer>1</integer>
+				<key>runningsubtext</key>
+				<string>正在加载项目列表...</string>
+				<key>script</key>
+				<string>./run.sh list -- "$1"</string>
+				<key>scriptargtype</key>
+				<integer>1</integer>
+				<key>scriptfile</key>
+				<string></string>
+				<key>subtext</key>
+				<string>⌘：访达显示 · ⌥：终端打开 · ⌃：复制路径 · ⇧：选择其他应用/组合</string>
+				<key>title</key>
+				<string>使用指定应用或组合打开项目</string>
+				<key>type</key>
+				<integer>11</integer>
+				<key>withspace</key>
+				<true/>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.input.scriptfilter</string>
+			<key>uid</key>
+			<string>CBD343D1-1736-4418-B8D9-80A60D4E10DE</string>
+			<key>version</key>
+			<integer>3</integer>
+		</dict>
 		<dict>
 			<key>config</key>
 			<dict>
@@ -185,7 +349,7 @@
 				<key>escaping</key>
 				<integer>102</integer>
 				<key>keyword</key>
-				<string>{var:key1}||{var:key2}||{var:key3}||{var:key4}||{var:key5}||{var:key6}</string>
+				<string>{var:open}</string>
 				<key>queuedelaycustom</key>
 				<integer>3</integer>
 				<key>queuedelayimmediatelyinitially</key>
@@ -195,54 +359,96 @@
 				<key>queuemode</key>
 				<integer>1</integer>
 				<key>runningsubtext</key>
-				<string></string>
+				<string>正在获取访达目录...</string>
 				<key>script</key>
-				<string>query=$1
-
-./py3.sh list.py "$query"</string>
+				<string>./run.sh open-finder --mode smart "$1"</string>
 				<key>scriptargtype</key>
 				<integer>1</integer>
 				<key>scriptfile</key>
 				<string></string>
 				<key>subtext</key>
-				<string></string>
+				<string>优先打开访达选中项（文件则取父目录），否则打开当前访达窗口</string>
 				<key>title</key>
-				<string></string>
+				<string>用指定应用或组合打开访达文件夹</string>
 				<key>type</key>
-				<integer>0</integer>
+				<integer>11</integer>
 				<key>withspace</key>
 				<true/>
 			</dict>
 			<key>type</key>
 			<string>alfred.workflow.input.scriptfilter</string>
 			<key>uid</key>
-			<string>CBD343D1-1736-4418-B8D9-80A60D4E10DE</string>
+			<string>2D37A8A5-AECA-4276-8AC7-53A32624B417</string>
 			<key>version</key>
 			<integer>3</integer>
 		</dict>
 		<dict>
 			<key>config</key>
 			<dict>
-				<key>path</key>
-				<string>{query}</string>
+				<key>alfredfiltersresults</key>
+				<true/>
+				<key>alfredfiltersresultsmatchmode</key>
+				<integer>2</integer>
+				<key>argumenttreatemptyqueryasnil</key>
+				<true/>
+				<key>argumenttrimmode</key>
+				<integer>0</integer>
+				<key>argumenttype</key>
+				<integer>1</integer>
+				<key>escaping</key>
+				<integer>102</integer>
+				<key>keyword</key>
+				<string>{var:open_current}</string>
+				<key>queuedelaycustom</key>
+				<integer>3</integer>
+				<key>queuedelayimmediatelyinitially</key>
+				<true/>
+				<key>queuedelaymode</key>
+				<integer>0</integer>
+				<key>queuemode</key>
+				<integer>1</integer>
+				<key>runningsubtext</key>
+				<string>正在获取当前访达窗口...</string>
+				<key>script</key>
+				<string>./run.sh open-finder --mode active "$1"</string>
+				<key>scriptargtype</key>
+				<integer>1</integer>
+				<key>scriptfile</key>
+				<string></string>
+				<key>subtext</key>
+				<string>打开当前活动的访达窗口所在目录</string>
+				<key>title</key>
+				<string>用指定应用或组合打开当前访达窗口</string>
+				<key>type</key>
+				<integer>11</integer>
+				<key>withspace</key>
+				<true/>
 			</dict>
 			<key>type</key>
-			<string>alfred.workflow.action.revealfile</string>
+			<string>alfred.workflow.input.scriptfilter</string>
 			<key>uid</key>
-			<string>40FEE1DE-4913-41C5-B8BC-FCBBF58C0DEC</string>
+			<string>74F097BE-59FF-4270-A630-B11F15101E1A</string>
 			<key>version</key>
-			<integer>1</integer>
+			<integer>3</integer>
 		</dict>
 		<dict>
 			<key>config</key>
 			<dict>
-				<key>path</key>
-				<string>{query}</string>
+				<key>acceptsfiles</key>
+				<true/>
+				<key>acceptsmulti</key>
+				<integer>0</integer>
+				<key>acceptstext</key>
+				<false/>
+				<key>acceptsurls</key>
+				<false/>
+				<key>name</key>
+				<string>使用 Workspace Manager 打开</string>
 			</dict>
 			<key>type</key>
-			<string>alfred.workflow.action.browseinterminal</string>
+			<string>alfred.workflow.trigger.universalaction</string>
 			<key>uid</key>
-			<string>0FDFEC86-243D-4A13-BEF3-A1A8AA5A584C</string>
+			<string>A1B2C3D4-1111-4000-8000-000000000002</string>
 			<key>version</key>
 			<integer>1</integer>
 		</dict>
@@ -264,88 +470,53 @@
 		<dict>
 			<key>config</key>
 			<dict>
-				<key>alfredfiltersresults</key>
-				<false/>
-				<key>alfredfiltersresultsmatchmode</key>
-				<integer>0</integer>
-				<key>argumenttreatemptyqueryasnil</key>
-				<true/>
-				<key>argumenttrimmode</key>
-				<integer>0</integer>
-				<key>argumenttype</key>
-				<integer>1</integer>
-				<key>escaping</key>
-				<integer>102</integer>
-				<key>keyword</key>
-				<string>{var:open}</string>
-				<key>queuedelaycustom</key>
-				<integer>3</integer>
-				<key>queuedelayimmediatelyinitially</key>
-				<true/>
-				<key>queuedelaymode</key>
-				<integer>0</integer>
-				<key>queuemode</key>
-				<integer>1</integer>
-				<key>runningsubtext</key>
-				<string></string>
-				<key>script</key>
-				<string>./py3.sh open_select.py</string>
-				<key>scriptargtype</key>
-				<integer>1</integer>
-				<key>scriptfile</key>
-				<string></string>
-				<key>subtext</key>
-				<string></string>
-				<key>title</key>
-				<string></string>
-				<key>type</key>
-				<integer>11</integer>
-				<key>withspace</key>
-				<true/>
-			</dict>
-			<key>type</key>
-			<string>alfred.workflow.input.scriptfilter</string>
-			<key>uid</key>
-			<string>2D37A8A5-AECA-4276-8AC7-53A32624B417</string>
-			<key>version</key>
-			<integer>3</integer>
-		</dict>
-		<dict>
-			<key>config</key>
-			<dict>
 				<key>conditions</key>
 				<array>
 					<dict>
 						<key>inputstring</key>
-						<string>{var:app_name}</string>
+						<string>{var:action}</string>
 						<key>matchcasesensitive</key>
 						<false/>
 						<key>matchmode</key>
 						<integer>0</integer>
 						<key>matchstring</key>
-						<string>warp</string>
+						<string>choose_app</string>
 						<key>outputlabel</key>
-						<string></string>
+						<string>choose_app</string>
 						<key>uid</key>
-						<string>F87E5E13-7AC1-47F1-B75D-0E344EAF0111</string>
+						<string>A1B2C3D4-2222-4000-8000-000000000001</string>
 					</dict>
 					<dict>
 						<key>inputstring</key>
-						<string>{var:app_name}</string>
+						<string>{var:action}</string>
 						<key>matchcasesensitive</key>
 						<false/>
 						<key>matchmode</key>
 						<integer>0</integer>
 						<key>matchstring</key>
-						<string>item2</string>
+						<string>reveal</string>
 						<key>outputlabel</key>
-						<string></string>
+						<string>reveal</string>
 						<key>uid</key>
-						<string>49C09086-DA69-45AB-8C62-B90E1A7E9DD4</string>
+						<string>A1B2C3D4-2222-4000-8000-000000000002</string>
+					</dict>
+					<dict>
+						<key>inputstring</key>
+						<string>{var:action}</string>
+						<key>matchcasesensitive</key>
+						<false/>
+						<key>matchmode</key>
+						<integer>0</integer>
+						<key>matchstring</key>
+						<string>copy</string>
+						<key>outputlabel</key>
+						<string>copy</string>
+						<key>uid</key>
+						<string>A1B2C3D4-2222-4000-8000-000000000003</string>
 					</dict>
 				</array>
 				<key>elselabel</key>
-				<string>else</string>
+				<string>open</string>
 				<key>hideelse</key>
 				<false/>
 			</dict>
@@ -359,22 +530,87 @@
 		<dict>
 			<key>config</key>
 			<dict>
+				<key>argument</key>
+				<string></string>
+				<key>passthroughargument</key>
+				<false/>
+				<key>variables</key>
+				<dict>
+					<key>target_folder</key>
+					<string>{query}</string>
+				</dict>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.utility.argument</string>
+			<key>uid</key>
+			<string>A1B2C3D4-1111-4000-8000-000000000003</string>
+			<key>version</key>
+			<integer>1</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>alfredfiltersresults</key>
+				<true/>
+				<key>alfredfiltersresultsmatchmode</key>
+				<integer>2</integer>
+				<key>argumenttreatemptyqueryasnil</key>
+				<true/>
+				<key>argumenttrimmode</key>
+				<integer>0</integer>
+				<key>argumenttype</key>
+				<integer>1</integer>
+				<key>escaping</key>
+				<integer>102</integer>
+				<key>keyword</key>
+				<string></string>
+				<key>queuedelaycustom</key>
+				<integer>3</integer>
+				<key>queuedelayimmediatelyinitially</key>
+				<true/>
+				<key>queuedelaymode</key>
+				<integer>0</integer>
+				<key>queuemode</key>
+				<integer>1</integer>
+				<key>runningsubtext</key>
+				<string>正在加载应用列表...</string>
+				<key>script</key>
+				<string>./run.sh choose-app</string>
+				<key>scriptargtype</key>
+				<integer>1</integer>
+				<key>scriptfile</key>
+				<string></string>
+				<key>subtext</key>
+				<string>输入别名、应用名或组合名筛选</string>
+				<key>title</key>
+				<string>选择打开方式</string>
+				<key>type</key>
+				<integer>11</integer>
+				<key>withspace</key>
+				<false/>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.input.scriptfilter</string>
+			<key>uid</key>
+			<string>A1B2C3D4-1111-4000-8000-000000000004</string>
+			<key>version</key>
+			<integer>3</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
 				<key>concurrently</key>
 				<true/>
 				<key>escaping</key>
 				<integer>102</integer>
 				<key>script</key>
-				<string>echo ${app_name} ${folder_path}
-
-bundle_id=$(osascript -e "id of app \"$app_name\"" 2&gt;/dev/null)
-
-open -nb "$bundle_id"  --args $folder_path</string>
+				<string>./run.sh open</string>
 				<key>scriptargtype</key>
-				<integer>0</integer>
+				<integer>1</integer>
 				<key>scriptfile</key>
 				<string></string>
 				<key>type</key>
-				<integer>5</integer>
+				<integer>11</integer>
 			</dict>
 			<key>type</key>
 			<string>alfred.workflow.action.script</string>
@@ -386,51 +622,15 @@ open -nb "$bundle_id"  --args $folder_path</string>
 		<dict>
 			<key>config</key>
 			<dict>
-				<key>alfredfiltersresults</key>
-				<false/>
-				<key>alfredfiltersresultsmatchmode</key>
-				<integer>0</integer>
-				<key>argumenttreatemptyqueryasnil</key>
-				<true/>
-				<key>argumenttrimmode</key>
-				<integer>0</integer>
-				<key>argumenttype</key>
-				<integer>1</integer>
-				<key>escaping</key>
-				<integer>102</integer>
-				<key>keyword</key>
-				<string>{var:open_current}</string>
-				<key>queuedelaycustom</key>
-				<integer>3</integer>
-				<key>queuedelayimmediatelyinitially</key>
-				<true/>
-				<key>queuedelaymode</key>
-				<integer>0</integer>
-				<key>queuemode</key>
-				<integer>1</integer>
-				<key>runningsubtext</key>
-				<string></string>
-				<key>script</key>
-				<string>./py3.sh open_active.py</string>
-				<key>scriptargtype</key>
-				<integer>1</integer>
-				<key>scriptfile</key>
-				<string></string>
-				<key>subtext</key>
-				<string></string>
-				<key>title</key>
-				<string></string>
-				<key>type</key>
-				<integer>11</integer>
-				<key>withspace</key>
-				<true/>
+				<key>path</key>
+				<string>{var:folder_path}</string>
 			</dict>
 			<key>type</key>
-			<string>alfred.workflow.input.scriptfilter</string>
+			<string>alfred.workflow.action.revealfile</string>
 			<key>uid</key>
-			<string>74F097BE-59FF-4270-A630-B11F15101E1A</string>
+			<string>40FEE1DE-4913-41C5-B8BC-FCBBF58C0DEC</string>
 			<key>version</key>
-			<integer>3</integer>
+			<integer>1</integer>
 		</dict>
 		<dict>
 			<key>config</key>
@@ -438,7 +638,7 @@ open -nb "$bundle_id"  --args $folder_path</string>
 				<key>autopaste</key>
 				<false/>
 				<key>clipboardtext</key>
-				<string>{query}</string>
+				<string>{var:folder_path}</string>
 				<key>ignoredynamicplaceholders</key>
 				<false/>
 				<key>transient</key>
@@ -455,15 +655,53 @@ open -nb "$bundle_id"  --args $folder_path</string>
 			<key>config</key>
 			<dict>
 				<key>argumenttype</key>
+				<integer>2</integer>
+				<key>keyword</key>
+				<string>{var:manage_keyword}</string>
+				<key>subtext</key>
+				<string>打开可视化配置中心：管理应用、工作区目录与多工具启动组合</string>
+				<key>text</key>
+				<string>Workspace Manager 配置中心</string>
+				<key>withspace</key>
+				<false/>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.input.keyword</string>
+			<key>uid</key>
+			<string>C1B2C3D4-1111-4000-8000-000000000001</string>
+			<key>version</key>
+			<integer>1</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>launchmode</key>
 				<integer>1</integer>
+				<key>path</key>
+				<string>manager.alfredui</string>
+				<key>stackview</key>
+				<false/>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.userinterface.alfredui</string>
+			<key>uid</key>
+			<string>C1B2C3D4-1111-4000-8000-000000000002</string>
+			<key>version</key>
+			<integer>1</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>argumenttype</key>
+				<integer>2</integer>
 				<key>keyword</key>
 				<string>refresh</string>
 				<key>subtext</key>
-				<string></string>
+				<string>强制刷新 Workspace Manager 的应用与项目缓存</string>
 				<key>text</key>
-				<string>refresh cache</string>
+				<string>刷新工作区缓存</string>
 				<key>withspace</key>
-				<true/>
+				<false/>
 			</dict>
 			<key>type</key>
 			<string>alfred.workflow.input.keyword</string>
@@ -480,9 +718,7 @@ open -nb "$bundle_id"  --args $folder_path</string>
 				<key>escaping</key>
 				<integer>102</integer>
 				<key>script</key>
-				<string>query=$1
-
-./py3.sh refresh.py</string>
+				<string>./run.sh refresh</string>
 				<key>scriptargtype</key>
 				<integer>1</integer>
 				<key>scriptfile</key>
@@ -497,144 +733,165 @@ open -nb "$bundle_id"  --args $folder_path</string>
 			<key>version</key>
 			<integer>2</integer>
 		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>lastpathcomponent</key>
+				<false/>
+				<key>onlyshowifquerypopulated</key>
+				<true/>
+				<key>removeextension</key>
+				<false/>
+				<key>text</key>
+				<string>{query}</string>
+				<key>title</key>
+				<string>Workspace Manager</string>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.output.notification</string>
+			<key>uid</key>
+			<string>A1B2C3D4-1111-4000-8000-000000000005</string>
+			<key>version</key>
+			<integer>1</integer>
+		</dict>
 	</array>
 	<key>readme</key>
-	<string># Workspace Manager Alfred Workflow
+	<string># Workspace Manager Alfred Workflow (v2)
 
-A powerful Alfred workflow that allows you to quickly open projects in different IDEs.
+使用任意 IDE、Git 客户端、终端或多工具组合快速打开工作区项目与访达目录。
 
-## Features
+## 配置中心（Alfred 6 UI）
 
-- Support multiple workspace directories
-- Multiple IDE configurations (up to 6)
-- Exclude specific folders
-- Fuzzy search project names
-- Hold Command key to reveal in Finder
+- `wm`：打开浅色可视化配置中心
+  - **应用与工作区（⌘1）**：搜索本机支持打开文件夹的应用、绑定/修改/移除快捷关键词、设为终端，以及用系统弹窗增删工作区目录
+  - **多工具组合启动（⌘2）**：勾选多个应用保存为组合，支持绑定专属快捷关键词（如 `fe`），保存后直接在 Alfred 输入 `fe &lt;项目名&gt;` 一键同时拉起全部工具
 
-## Configuration
+## 极速键盘触发
 
-### Environment Variables
-
-1. `workspace`: Workspace paths (comma-separated) Example: `~/Projects,~/Work`
-
-2. `exclude`: Folders to exclude (comma-separated) Example: `xxx/xxx`
-
-3. IDE Configuration (up to 6):
-   - `key1` - `key6`: Trigger keywords
-   - `app1` - `app6`: Corresponding application paths
-
-&gt; Note: You can configure any IDE, but custom icons are only available for the IDEs listed in the "Supported IDEs" section.
-
-Configuration example:
-
-```
-key1: vs
-app1: /Applications/Visual Studio Code.app
-
-key2: ij
-app2: /Applications/IntelliJ IDEA.app
-```
-
-## Usage
-
-1. Type the configured keyword (e.g., `vs`) in Alfred
-2. Enter project name to search
-3. Press Enter to open the selected project in the corresponding IDE
-4. Hold Command while selecting to reveal in Finder
-
-
-## Supported IDEs
-
-The workflow includes icons for:
-
-- Visual Studio Code
-- IntelliJ IDEA (Ultimate &amp; Community)
-- PyCharm (Professional &amp; Community)
-- WebStorm
-- PhpStorm
-- CLion
-- GoLand
-- Fleet
-- Rider
-- RustRover</string>
+- `p &lt;项目名&gt;`：统一搜索项目（回车用上次应用，⌘ 选应用/组合，⌥ 终端，⌃ 访达，⇧ 复制）
+- `&lt;关键词&gt; &lt;项目名&gt;`：默认 `vs` + 所有通过 `wm` 添加的应用关键词与组合关键词
+- `op` / `opc` / Universal Action：打开访达选中项、当前窗口或任意目录（支持选择单个应用或组合）
+- `refresh`：强制刷新缓存</string>
 	<key>uidata</key>
 	<dict>
-		<key>0FDFEC86-243D-4A13-BEF3-A1A8AA5A584C</key>
-		<dict>
-			<key>xpos</key>
-			<real>860</real>
-			<key>ypos</key>
-			<real>405</real>
-		</dict>
 		<key>2D37A8A5-AECA-4276-8AC7-53A32624B417</key>
 		<dict>
 			<key>xpos</key>
 			<real>250</real>
 			<key>ypos</key>
-			<real>410</real>
+			<real>340</real>
 		</dict>
 		<key>40FEE1DE-4913-41C5-B8BC-FCBBF58C0DEC</key>
 		<dict>
 			<key>xpos</key>
-			<real>780</real>
+			<real>900</real>
 			<key>ypos</key>
-			<real>235</real>
+			<real>240</real>
 		</dict>
 		<key>4D0F98B5-A770-4655-B924-AFA64125CBB4</key>
 		<dict>
 			<key>xpos</key>
-			<real>35</real>
+			<real>40</real>
 			<key>ypos</key>
-			<real>760</real>
+			<real>880</real>
 		</dict>
 		<key>663A8F71-BD10-4E58-AF25-F61E411D5C9C</key>
 		<dict>
 			<key>xpos</key>
-			<real>855</real>
+			<real>900</real>
 			<key>ypos</key>
-			<real>730</real>
+			<real>380</real>
 		</dict>
 		<key>69C725F5-2A74-4863-965D-0B8BAD0095F6</key>
 		<dict>
 			<key>xpos</key>
-			<real>705</real>
+			<real>610</real>
 			<key>ypos</key>
-			<real>440</real>
+			<real>290</real>
 		</dict>
 		<key>74F097BE-59FF-4270-A630-B11F15101E1A</key>
 		<dict>
 			<key>xpos</key>
-			<real>255</real>
+			<real>250</real>
 			<key>ypos</key>
-			<real>600</real>
+			<real>480</real>
+		</dict>
+		<key>A1B2C3D4-1111-4000-8000-000000000001</key>
+		<dict>
+			<key>xpos</key>
+			<real>250</real>
+			<key>ypos</key>
+			<real>60</real>
+		</dict>
+		<key>A1B2C3D4-1111-4000-8000-000000000002</key>
+		<dict>
+			<key>xpos</key>
+			<real>250</real>
+			<key>ypos</key>
+			<real>610</real>
+		</dict>
+		<key>A1B2C3D4-1111-4000-8000-000000000003</key>
+		<dict>
+			<key>xpos</key>
+			<real>840</real>
+			<key>ypos</key>
+			<real>80</real>
+		</dict>
+		<key>A1B2C3D4-1111-4000-8000-000000000004</key>
+		<dict>
+			<key>xpos</key>
+			<real>960</real>
+			<key>ypos</key>
+			<real>55</real>
+		</dict>
+		<key>A1B2C3D4-1111-4000-8000-000000000005</key>
+		<dict>
+			<key>xpos</key>
+			<real>480</real>
+			<key>ypos</key>
+			<real>880</real>
 		</dict>
 		<key>A8C4ABAA-B471-4121-8BC1-C6625AD40D94</key>
 		<dict>
 			<key>xpos</key>
 			<real>250</real>
 			<key>ypos</key>
-			<real>760</real>
+			<real>880</real>
 		</dict>
 		<key>ADD6CC94-AB5C-443E-8B5E-4A642DECA205</key>
 		<dict>
 			<key>xpos</key>
-			<real>860</real>
+			<real>900</real>
 			<key>ypos</key>
-			<real>565</real>
+			<real>520</real>
+		</dict>
+		<key>C1B2C3D4-1111-4000-8000-000000000001</key>
+		<dict>
+			<key>xpos</key>
+			<real>40</real>
+			<key>ypos</key>
+			<real>750</real>
+		</dict>
+		<key>C1B2C3D4-1111-4000-8000-000000000002</key>
+		<dict>
+			<key>xpos</key>
+			<real>250</real>
+			<key>ypos</key>
+			<real>750</real>
 		</dict>
 		<key>C8F71183-39A6-4E9A-B220-5B527E7F2D48</key>
 		<dict>
 			<key>xpos</key>
-			<real>30</real>
+			<real>40</real>
 			<key>ypos</key>
-			<real>405</real>
+			<real>280</real>
 		</dict>
 		<key>CBD343D1-1736-4418-B8D9-80A60D4E10DE</key>
 		<dict>
 			<key>xpos</key>
 			<real>250</real>
 			<key>ypos</key>
-			<real>235</real>
+			<real>200</real>
 		</dict>
 	</dict>
 	<key>userconfigurationconfig</key>
@@ -645,16 +902,16 @@ The workflow includes icons for:
 				<key>default</key>
 				<string></string>
 				<key>placeholder</key>
-				<string></string>
+				<string>~/Projects, ~/Work</string>
 				<key>required</key>
 				<true/>
 				<key>trim</key>
 				<true/>
 			</dict>
 			<key>description</key>
-			<string>workspace</string>
+			<string>工作区目录路径（也可在 wm 配置中心直接添加/移除目录）</string>
 			<key>label</key>
-			<string>workspace</string>
+			<string>工作区路径</string>
 			<key>type</key>
 			<string>textfield</string>
 			<key>variable</key>
@@ -666,20 +923,69 @@ The workflow includes icons for:
 				<key>default</key>
 				<string></string>
 				<key>placeholder</key>
-				<string></string>
+				<string>node_modules, archive/*</string>
 				<key>required</key>
 				<false/>
 				<key>trim</key>
 				<true/>
 			</dict>
 			<key>description</key>
-			<string>the folder you want to exclude</string>
+			<string>需要排除的目录名或通配符规则（英文逗号分隔）</string>
 			<key>label</key>
-			<string>exclude</string>
+			<string>排除规则</string>
 			<key>type</key>
 			<string>textfield</string>
 			<key>variable</key>
 			<string>exclude</string>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<string>1</string>
+				<key>pairs</key>
+				<array>
+					<array>
+						<string>1 层（仅直接子目录）</string>
+						<string>1</string>
+					</array>
+					<array>
+						<string>2 层</string>
+						<string>2</string>
+					</array>
+					<array>
+						<string>3 层</string>
+						<string>3</string>
+					</array>
+				</array>
+			</dict>
+			<key>description</key>
+			<string>每个工作区目录向下扫描的层级深度</string>
+			<key>label</key>
+			<string>扫描深度</string>
+			<key>type</key>
+			<string>popupbutton</string>
+			<key>variable</key>
+			<string>scan_depth</string>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<true/>
+				<key>required</key>
+				<false/>
+				<key>text</key>
+				<string>遇到 .git 仓库时停止继续向下扫描</string>
+			</dict>
+			<key>description</key>
+			<string>扫描深度大于 1 层时建议开启</string>
+			<key>label</key>
+			<string>Git 仓库边界</string>
+			<key>type</key>
+			<string>checkbox</string>
+			<key>variable</key>
+			<string>stop_at_git</string>
 		</dict>
 		<dict>
 			<key>config</key>
@@ -687,16 +993,16 @@ The workflow includes icons for:
 				<key>default</key>
 				<string>vs</string>
 				<key>placeholder</key>
-				<string></string>
+				<string>vs</string>
 				<key>required</key>
-				<true/>
+				<false/>
 				<key>trim</key>
 				<true/>
 			</dict>
 			<key>description</key>
-			<string></string>
+			<string>默认应用的快捷关键词（更多应用与组合请在 wm 配置中心添加）</string>
 			<key>label</key>
-			<string>keyword1</string>
+			<string>默认快捷关键词</string>
 			<key>type</key>
 			<string>textfield</string>
 			<key>variable</key>
@@ -710,228 +1016,60 @@ The workflow includes icons for:
 				<key>filtermode</key>
 				<integer>2</integer>
 				<key>placeholder</key>
-				<string></string>
+				<string>/Applications/Visual Studio Code.app</string>
 				<key>required</key>
-				<true/>
+				<false/>
 			</dict>
 			<key>description</key>
-			<string>the keyword you want to trigger and The app you want keyword1 to open</string>
+			<string>默认应用（无历史记录时作为 p 的默认打开方式）</string>
 			<key>label</key>
+			<string>默认应用</string>
+			<key>type</key>
+			<string>filepicker</string>
+			<key>variable</key>
 			<string>app1</string>
-			<key>type</key>
-			<string>filepicker</string>
-			<key>variable</key>
-			<string>app1</string>
 		</dict>
 		<dict>
 			<key>config</key>
 			<dict>
 				<key>default</key>
-				<string>ws</string>
+				<string>wm</string>
 				<key>placeholder</key>
-				<string></string>
-				<key>required</key>
-				<true/>
-				<key>trim</key>
-				<true/>
-			</dict>
-			<key>description</key>
-			<string></string>
-			<key>label</key>
-			<string>keyword2</string>
-			<key>type</key>
-			<string>textfield</string>
-			<key>variable</key>
-			<string>key2</string>
-		</dict>
-		<dict>
-			<key>config</key>
-			<dict>
-				<key>default</key>
-				<string>WebStorm</string>
-				<key>filtermode</key>
-				<integer>2</integer>
-				<key>placeholder</key>
-				<string></string>
-				<key>required</key>
-				<true/>
-			</dict>
-			<key>description</key>
-			<string>the keyword2 you want to trigger and The app you want keyword2 to open</string>
-			<key>label</key>
-			<string>app2</string>
-			<key>type</key>
-			<string>filepicker</string>
-			<key>variable</key>
-			<string>app2</string>
-		</dict>
-		<dict>
-			<key>config</key>
-			<dict>
-				<key>default</key>
-				<string>ij</string>
-				<key>placeholder</key>
-				<string></string>
-				<key>required</key>
-				<true/>
-				<key>trim</key>
-				<true/>
-			</dict>
-			<key>description</key>
-			<string></string>
-			<key>label</key>
-			<string>keyword3</string>
-			<key>type</key>
-			<string>textfield</string>
-			<key>variable</key>
-			<string>key3</string>
-		</dict>
-		<dict>
-			<key>config</key>
-			<dict>
-				<key>default</key>
-				<string>IntelliJ IDEA Ultimate</string>
-				<key>filtermode</key>
-				<integer>2</integer>
-				<key>placeholder</key>
-				<string></string>
-				<key>required</key>
-				<true/>
-			</dict>
-			<key>description</key>
-			<string>the keyword3 you want to trigger and The app you want keyword3 to open</string>
-			<key>label</key>
-			<string>app3</string>
-			<key>type</key>
-			<string>filepicker</string>
-			<key>variable</key>
-			<string>app3</string>
-		</dict>
-		<dict>
-			<key>config</key>
-			<dict>
-				<key>default</key>
-				<string>go</string>
-				<key>placeholder</key>
-				<string></string>
+				<string>wm</string>
 				<key>required</key>
 				<false/>
 				<key>trim</key>
 				<true/>
 			</dict>
 			<key>description</key>
-			<string></string>
+			<string>打开可视化配置中心（管理应用、工作区目录与多工具组合启动）</string>
 			<key>label</key>
-			<string>keyword4</string>
+			<string>配置中心关键词</string>
 			<key>type</key>
 			<string>textfield</string>
 			<key>variable</key>
-			<string>key4</string>
+			<string>manage_keyword</string>
 		</dict>
 		<dict>
 			<key>config</key>
 			<dict>
 				<key>default</key>
-				<string>GoLand</string>
-				<key>filtermode</key>
-				<integer>2</integer>
+				<string>p</string>
 				<key>placeholder</key>
-				<string></string>
-				<key>required</key>
-				<true/>
-			</dict>
-			<key>description</key>
-			<string>the keyword4 you want to trigger and The app you want keyword4 to open</string>
-			<key>label</key>
-			<string>app4</string>
-			<key>type</key>
-			<string>filepicker</string>
-			<key>variable</key>
-			<string>app4</string>
-		</dict>
-		<dict>
-			<key>config</key>
-			<dict>
-				<key>default</key>
-				<string>cs</string>
-				<key>placeholder</key>
-				<string></string>
+				<string>p</string>
 				<key>required</key>
 				<false/>
 				<key>trim</key>
 				<true/>
 			</dict>
 			<key>description</key>
-			<string></string>
+			<string>极速项目搜索关键词（回车：上次应用，⌘：选应用/组合，⌥：终端）</string>
 			<key>label</key>
-			<string>keyword5</string>
+			<string>项目搜索关键词</string>
 			<key>type</key>
 			<string>textfield</string>
 			<key>variable</key>
-			<string>key5</string>
-		</dict>
-		<dict>
-			<key>config</key>
-			<dict>
-				<key>default</key>
-				<string>Cursor</string>
-				<key>filtermode</key>
-				<integer>2</integer>
-				<key>placeholder</key>
-				<string></string>
-				<key>required</key>
-				<true/>
-			</dict>
-			<key>description</key>
-			<string>the keyword5 you want to trigger and The app you want keyword5 to open</string>
-			<key>label</key>
-			<string>app5</string>
-			<key>type</key>
-			<string>filepicker</string>
-			<key>variable</key>
-			<string>app5</string>
-		</dict>
-		<dict>
-			<key>config</key>
-			<dict>
-				<key>default</key>
-				<string>pc</string>
-				<key>placeholder</key>
-				<string></string>
-				<key>required</key>
-				<false/>
-				<key>trim</key>
-				<true/>
-			</dict>
-			<key>description</key>
-			<string></string>
-			<key>label</key>
-			<string>keyword6</string>
-			<key>type</key>
-			<string>textfield</string>
-			<key>variable</key>
-			<string>key6</string>
-		</dict>
-		<dict>
-			<key>config</key>
-			<dict>
-				<key>default</key>
-				<string>PyCharm Professional Edition</string>
-				<key>filtermode</key>
-				<integer>2</integer>
-				<key>placeholder</key>
-				<string></string>
-				<key>required</key>
-				<true/>
-			</dict>
-			<key>description</key>
-			<string>the keyword6 you want to trigger and The app you want keyword6 to open</string>
-			<key>label</key>
-			<string>app6</string>
-			<key>type</key>
-			<string>filepicker</string>
-			<key>variable</key>
-			<string>app6</string>
+			<string>project_keyword</string>
 		</dict>
 		<dict>
 			<key>config</key>
@@ -939,16 +1077,16 @@ The workflow includes icons for:
 				<key>default</key>
 				<string>op</string>
 				<key>placeholder</key>
-				<string></string>
+				<string>op</string>
 				<key>required</key>
-				<true/>
+				<false/>
 				<key>trim</key>
 				<true/>
 			</dict>
 			<key>description</key>
-			<string></string>
+			<string>智能访达打开关键词（优先选中项，否则当前访达窗口）</string>
 			<key>label</key>
-			<string>open floder with</string>
+			<string>打开访达文件夹关键词</string>
 			<key>type</key>
 			<string>textfield</string>
 			<key>variable</key>
@@ -960,26 +1098,54 @@ The workflow includes icons for:
 				<key>default</key>
 				<string>opc</string>
 				<key>placeholder</key>
-				<string></string>
+				<string>opc</string>
 				<key>required</key>
-				<true/>
+				<false/>
 				<key>trim</key>
 				<true/>
 			</dict>
 			<key>description</key>
-			<string></string>
+			<string>直接打开当前活动访达窗口的关键词（留空则禁用）</string>
 			<key>label</key>
-			<string>Open the current active folder</string>
+			<string>打开当前访达窗口关键词</string>
 			<key>type</key>
 			<string>textfield</string>
 			<key>variable</key>
 			<string>open_current</string>
 		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<string></string>
+				<key>filtermode</key>
+				<integer>2</integer>
+				<key>placeholder</key>
+				<string>自动识别（Warp / iTerm / Ghostty / 终端）</string>
+				<key>required</key>
+				<false/>
+			</dict>
+			<key>description</key>
+			<string>按 ⌥ + 回车时使用的终端应用（留空则自动识别已配置的终端）</string>
+			<key>label</key>
+			<string>终端应用</string>
+			<key>type</key>
+			<string>filepicker</string>
+			<key>variable</key>
+			<string>terminal_app</string>
+		</dict>
 	</array>
+	<key>variables</key>
+	<dict>
+		<key>dynamic_keywords</key>
+		<string>wa||w</string>
+	</dict>
 	<key>variablesdontexport</key>
-	<array/>
+	<array>
+		<string>dynamic_keywords</string>
+	</array>
 	<key>version</key>
-	<string>1.0.8</string>
+	<string>2.2.0</string>
 	<key>webaddress</key>
 	<string>https://github.com/gp0119/workspace-manager</string>
 </dict>

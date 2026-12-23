@@ -1,0 +1,8 @@
+#!/bin/zsh
+set -euo pipefail
+
+BUNDLE_DIR="${0:A:h}"
+WORKFLOW_DIR="${BUNDLE_DIR:h}"
+export PYTHONPATH="${WORKFLOW_DIR}/src${PYTHONPATH:+:$PYTHONPATH}"
+
+exec /usr/bin/python3 -m workspace_manager.ui_manager "$@"

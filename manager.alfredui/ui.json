@@ -1,0 +1,207 @@
+{
+  "bundleid": "com.gp.openByAlfred.ui.manager",
+  "iconpath": "../icon.png",
+  "log": { "level": "info", "internal": true },
+  "variablesconfig": {
+    "workspace": { "src": "variable", "default": "", "scriptenv": true },
+    "exclude": { "src": "variable", "default": "", "scriptenv": true },
+    "scan_depth": { "src": "variable", "default": "1", "scriptenv": true },
+    "stop_at_git": { "src": "variable", "default": "1", "scriptenv": true },
+    "key1": { "src": "variable", "default": "vs", "scriptenv": true },
+    "app1": { "src": "variable", "default": "Visual Studio Code", "scriptenv": true },
+    "terminal_app": { "src": "variable", "default": "", "scriptenv": true },
+    "dynamic_keywords": { "src": "variable", "default": "", "scriptenv": true },
+    "active_tab": { "default": "apps", "scriptenv": true },
+    "select_mode": { "default": "single", "scriptenv": true },
+    "editing_kind": { "default": "app", "scriptenv": true },
+    "editing_entry_id": { "default": "", "scriptenv": true },
+    "editing_is_default": { "default": "0", "scriptenv": true },
+    "selected_apps_json": { "default": "[]", "scriptenv": true },
+    "active_app_path": { "default": "", "scriptenv": true },
+    "ui_workspaces": { "default": "", "scriptenv": true },
+    "editing_project_path": { "default": "", "scriptenv": true },
+    "editing_project_name": { "default": "", "scriptenv": true },
+    "editing_project_pinned": { "default": "0", "scriptenv": true },
+    "project_group_filter": { "default": "__all__", "scriptenv": true }
+  },
+  "window": {
+    "id": "mainWindow",
+    "title": "Workspace Manager · 配置中心",
+    "appearance": "light",
+    "borderless": true,
+    "cornerradius": 18,
+    "movablebybackground": true,
+    "blur": false,
+    "background": "#F5F6F8",
+    "size": { "width": 960, "height": 660 },
+    "minsize": { "width": 880, "height": 600 },
+    "padding": 0,
+    "root": {
+      "type": "view",
+      "appearance": "light",
+      "layout": "border",
+      "background": "#F5F6F8",
+      "padding": 14,
+      "spacing": 10,
+      "shortcuts": [
+        {
+          "shortcut": "⎋",
+          "action": { "type": "function", "src": "mainWindow", "args": "close" }
+        },
+        {
+          "shortcut": "⌘W",
+          "action": { "type": "function", "src": "mainWindow", "args": "close" }
+        }
+      ],
+      "events": [
+        {
+          "triggers": "preload",
+          "action": {
+            "type": "script",
+            "src": "bridge",
+            "args": ["init", "apps"]
+          }
+        }
+      ],
+      "components": [
+        {
+          "constraints": { "region": "top" },
+          "type": "view",
+          "layout": "border",
+          "padding": 8,
+          "spacing": 10,
+          "cornerradius": 12,
+          "background": "#FFFFFF",
+          "components": [
+            {
+              "constraints": { "region": "left", "position": "centre" },
+              "type": "view",
+              "layout": "inline",
+              "direction": "horizontal",
+              "spacing": 6,
+              "components": [
+                {
+                  "id": "tabAppsPill",
+                  "type": "view",
+                  "layout": "stack",
+                  "padding": 7,
+                  "cornerradius": 8,
+                  "background": "#EEF2FF",
+                  "components": [
+                    {
+                      "constraints": { "position": "centre" },
+                      "id": "tabAppsBtn",
+                      "type": "button",
+                      "text": "应用与工作区",
+                      "bordered": false,
+                      "shortcut": "⌘1",
+                      "contenttintcolour": "#3730A3",
+                      "font": { "size": 12, "weight": "semibold" },
+                      "events": [
+                        {
+                          "triggers": "actioned",
+                          "action": {
+                            "type": "script",
+                            "src": "bridge",
+                            "args": ["switch-tab", "apps"]
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "tabProjectsPill",
+                  "type": "view",
+                  "layout": "stack",
+                  "padding": 7,
+                  "cornerradius": 8,
+                  "background": "#F4F6F9",
+                  "components": [
+                    {
+                      "constraints": { "position": "centre" },
+                      "id": "tabProjectsBtn",
+                      "type": "button",
+                      "text": "项目分组与别名",
+                      "bordered": false,
+                      "shortcut": "⌘2",
+                      "contenttintcolour": "#475569",
+                      "font": { "size": 12, "weight": "semibold" },
+                      "events": [
+                        {
+                          "triggers": "actioned",
+                          "action": {
+                            "type": "script",
+                            "src": "bridge",
+                            "args": ["switch-tab", "projects"]
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "constraints": { "region": "right", "position": "centre" },
+              "type": "view",
+              "layout": "stack",
+              "cornerradius": 7,
+              "background": "#F4F6F9",
+              "components": [
+                {
+                  "constraints": { "position": "centre", "size": { "width": 28, "height": 28 } },
+                  "id": "closeWindowBtn",
+                  "type": "button",
+                  "bordered": false,
+                  "contenttintcolour": "#64748B",
+                  "image": { "type": "symbol", "src": "xmark" },
+                  "tooltip": "关闭配置中心 (⎋ / ⌘W)",
+                  "events": [
+                    {
+                      "triggers": "actioned",
+                      "action": { "type": "function", "src": "mainWindow", "args": "close" }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mainContent",
+          "constraints": { "region": "centre" },
+          "type": "view",
+          "layout": "border",
+          "components": []
+        },
+        {
+          "constraints": { "region": "bottom" },
+          "type": "view",
+          "layout": "border",
+          "spacing": 12,
+          "components": [
+            {
+              "constraints": { "region": "centre", "position": "centre", "stretch": "horizontal", "insets": { "left": 4 } },
+              "id": "statusLabel",
+              "type": "label",
+              "text": "正在加载配置中心...",
+              "colour": "#64748B",
+              "font": { "size": 11 },
+              "linebreak": "truncatetail"
+            },
+            {
+              "constraints": { "region": "right", "position": "centre", "insets": { "right": 4 } },
+              "id": "shortcutsHint",
+              "type": "label",
+              "text": "⌘1/⌘2 切页 · ⌘F 搜索 · ⌘K 关键词 · ⌘S 保存 · ⌘R 刷新 · ⎋ 关闭",
+              "colour": "#94A3B8",
+              "font": { "size": 11 },
+              "textalign": "right"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
