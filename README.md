@@ -16,7 +16,7 @@
 
 - **Alfred 6 原生可视化配置中心（`wm`）**：配置面板默认仅保留 1 组应用；输入 `wm` 打开浅色原生分栏窗口，内含两个 Tab：
   - **应用与工作区（`⌘1`）**：统一管理所有启动入口与工作区目录——支持「**单选应用**」与「**多选组合**」自由切换：选 1 个应用即为单开快捷入口（如 `wa` → Warp），选 2 个及以上应用即为多工具一键组合启动（如 `fe` → VS Code + Warp），同时支持设为默认终端、浏览任意 `.app` 以及增量增删工作区目录
-  - **项目分组与别名（`⌘2`）**：支持按工作区文件夹 / 分组 / 置顶筛选，为项目设置醒目别名（展示为 `★ 目录名 — 别名`）、归属分组（`[分组]`）、置顶优先排序与补充标签；**自动通过 macOS 原生 ICU 生成中文全拼与拼音首字母**，英文输入法下也能秒搜中文别名和分组
+  - **项目分组与别名（`⌘2`）**：支持按工作区文件夹 / 分组 / 置顶筛选，为项目设置醒目别名（展示为 `目录名 — 别名`，置顶时前加 `★`）、归属分组（`[分组]`）、置顶优先排序与补充标签；**自动通过 macOS 原生 ICU 生成中文全拼与拼音首字母**，英文输入法下也能秒搜中文别名和分组
 - **极速项目搜索（`p`）**：跨多个工作区模糊搜索项目（支持目录名、别名、分组、`#分组`、拼音首字母与自定义标签），自动记住**每个项目上次使用的应用**
 - **原生应用图标**：通过 Alfred 原生 `fileicon` 自动提取 `.app` 图标，开箱支持 VS Code、Cursor、JetBrains 全家桶、Zed、Warp、Ghostty、iTerm2、Git 客户端等任意 macOS 应用，零图标维护成本
 - **智能访达联动 & Universal Action**：`op` 自动识别访达选中项（文件自动取父目录）或当前访达窗口并支持打字筛选应用；支持对 Alfred 中任意文件/文件夹按 `→` 直接调用
@@ -73,10 +73,13 @@
 ### 效果预览
 
 <p align="center">
-  <img src="./usage1.png" width="580" alt="项目搜索预览" />
+  <img src="./assets/search-preview.png" width="580" alt="项目搜索预览" />
 </p>
 <p align="center">
-  <img src="./usage2.png" width="580" alt="访达打开预览" />
+  <img src="./assets/config-apps.png" width="760" alt="配置中心：应用与工作区" />
+</p>
+<p align="center">
+  <img src="./assets/config-projects.png" width="760" alt="配置中心：项目分组与别名" />
 </p>
 
 ---
@@ -96,7 +99,7 @@
 | `project_keyword` | 否 | `p` | 统一项目搜索关键词 |
 | `open` | 否 | `op` | 智能访达打开关键词 |
 | `open_current` | 否 | `opc` | 打开当前活动访达窗口的关键词（留空则禁用） |
-| `terminal_app` | 否 | 自动识别 | `⌥ + Enter` 使用的终端应用（留空自动匹配 Warp / iTerm / Ghostty，兜底系统终端） |
+| `terminal_app` | 否 | 自动识别 | `⌥ + Enter` 使用的终端应用（留空自动匹配已配置的 Warp / iTerm / Ghostty / WezTerm / Kitty / Alacritty / Hyper / Tabby / Rio 等终端应用，兜底系统终端） |
 
 ---
 
