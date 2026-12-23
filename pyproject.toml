@@ -1,6 +1,6 @@
 [project]
 name = "workspace-manager"
-version = "2.0.0"
+version = "2.3.0"
 description = "Alfred workflow for quickly opening workspace projects and Finder folders in IDEs and terminals"
 readme = "README.md"
 requires-python = ">=3.9"
